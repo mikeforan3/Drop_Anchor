@@ -1,4 +1,4 @@
-# Drop Anchor
+# Drop Anchor v.23
 A versatile anchor placement tool for After Effects
 
 Designed by Mike Foran and Mike Ricca
