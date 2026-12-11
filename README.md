@@ -25,9 +25,9 @@ PANEL LAYOUT
 
 The panel contains a 3x3 directional arrow pad, a bottom control row, and a help button.
 
- ↖ ↑ ↗
- ← ⊗ →
- ↙ ↓ ↘
+ ↖ ↑ ↗  
+ ← ⊗ →  
+ ↙ ↓ ↘  
  ⌖ ◻ ?
 
 Arrow buttons (↖ ↑ ↗ ← → ↙ ↓ ↘) Nudge or snap the anchor point
