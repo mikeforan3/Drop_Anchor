@@ -7,7 +7,7 @@ Designed by Mike Foran and Mike Ricca
 
 OVERVIEW
 
-Drop Anchor is an After Effects ScriptUI panel that lets you reposition a layer's anchor point to any location — while automatically offsetting all Position keyframes to preserve the layer's visual registration. It works on 2D and 3D layers, supports parented layers at any nesting depth, and can operate on multiple selected layers simultaneously.
+Drop Anchor is an After Effects ScriptUI panel that lets you reposition a layer's anchor point to any location — while automatically offsetting all Position keyframes to preserve the layer's visual registration. It works on 2D and 3D layers, supports parented layers at any nesting depth, and can operate on multiple selected layers simultaneously. A headless script with just the core Crosshair function is also available for run tool managers like Kbar.
 
 ------------------------------------------------------------------------
 
